@@ -27,7 +27,7 @@
   Property is a specific single kind of data relevant to that item. For example, the number of speakers of Spanish.
   Value is either a reference to another item ( Earth's highest mountain is Mount Everest ) or a literal value (17.665.323 people).
 
-  Also, each Item and Property have numeric IDs. Item's numeric IDs start with Q and Property's numeric IDs start with P. This has two reasons. First, a name can be used in several concepts. For example, Cambridge(the city), Cambridge(the university), Cambridge(the dictionary). However, with numeric notations, since we have a unique ID for each Item and Property we do not have ambiguity problems. Also, this numeric notation makes Wikidata more computer readable. 
+  Also, each Item and Property have numeric IDs. Item's numeric IDs start with Q and Property's numeric IDs start with P. This has two reasons. First, a name can be used in several concepts. For example, Cambridge(the city), Cambridge(the university), Cambridge(the dictionary). However, with numeric notations, since we have a unique ID for each Item and Property we do not have ambiguity problems. Also, this numeric notation makes Wikidata more computer-readable. 
 
   Statement example with numeric IDs: 
   Q2631701 -> P2048 -> 472,44
@@ -38,6 +38,6 @@
 
   Wikidata is also a 'linked data' repository. This means that a single piece of data can point at another data. Therefore, for example, If we have a person and if his/her birth location is recorded, this recorded data links to that item such that ( Batuhan's Birth Place: Turkey -> Turkey ).
 
-  This is how Wikidata provides people 
+  This is how Wikidata solves two key problems and works. Thank you!
 
 
