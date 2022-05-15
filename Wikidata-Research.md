@@ -33,6 +33,7 @@
   Q2631701 -> P2048 -> 472,44
 
   Q2631701 refers to: https://www.wikidata.org/wiki/Q2631701
+
   P2048 refers to: https://www.wikidata.org/wiki/Property:P2048
 
   Wikidata is also a 'linked data' repository. This means that a single piece of data can point at another data. Therefore, for example, If we have a person and if his/her birth location is recorded, this recorded data links to that item such that ( Batuhan's Birth Place: Turkey -> Turkey ).
