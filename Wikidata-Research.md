@@ -22,11 +22,21 @@
 
   Let's continue to examine the solution. 'Structured data' means that each individual piece of data is managed on its own. It is identified and defined on its own. This is distinct from Wikipedia. A computer can identify, isolate and calculate that structured data and this helps us to create queries that we have mentioned above. Structured data is structured as follows: 
 
-  Statement = Item ---> Property ---> Value
+  Statement = Item ---> Property ---> Value, Example statement: Central Park Tower ---> height ----> 472,44 m
   Item is any topic. Premier Lig, England, Spanish, Inception etc. Each Item is described by a series of statements.
   Property is a specific single kind of data relevant to that item. For example, the number of speakers of Spanish.
   Value is either a reference to another item ( Earth's highest mountain is Mount Everest ) or a literal value (17.665.323 people).
 
-  Wikidata is also a 'linked data' repository. This means that single peace of data can point at another data. Therefore, for example, If we have a person and if his/her birth location is recorded, this recorded data links to that item such that ( Batuhan's Birth Place: Turkey -> Turkey ).
+  Also, each Item and Property have numeric IDs. Item's numeric IDs start with Q and Property's numeric IDs start with P. This has two reasons. First, a name can be used in several concepts. For example, Cambridge(the city), Cambridge(the university), Cambridge(the dictionary). However, with numeric notations, since we have a unique ID for each Item and Property we do not have ambiguity problems. Also, this numeric notation makes Wikidata more computer readable. 
+
+  Statement example with numeric IDs: 
+  Q2631701 -> P2048 -> 472,44
+
+  Q2631701 refers to: https://www.wikidata.org/wiki/Q2631701
+  P2048 refers to: https://www.wikidata.org/wiki/Property:P2048
+
+  Wikidata is also a 'linked data' repository. This means that a single piece of data can point at another data. Therefore, for example, If we have a person and if his/her birth location is recorded, this recorded data links to that item such that ( Batuhan's Birth Place: Turkey -> Turkey ).
+
+  This is how Wikidata provides people 
 
 
